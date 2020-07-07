@@ -102,12 +102,28 @@ It is important  that  credit  card  companies  are  able  to  recognize  fraudu
 **Solution:**
 
 a) In this task initially loaded all required libraries and read dataset. Checked for any null values in the dataset as we found nulls in  ‘Precip Type’  column replaces null value with rain value and loaded dependent and independent values into X and y. Then splitted complete dataset into training and testing data and performed analysis on the dataset. Used linear regression, Polynomial regression and Random forest regression to check for error rates. Randomforest yields much less error rate so applied that model. Below are screenshots of working code along with output images.
- 
+ ![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task3/screenshots/1.JPG)
+
+![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task3/screenshots/2.JPG)
+
+![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task3/screenshots/3.JPG)
+
+![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task3/screenshots/4.JPG)
+
+![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task3/screenshots/5.JPG)
+
+![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task3/screenshots/6.JPG)
 
 b& c)
 Below is the accuracy score for both test and training data as it yields better accuracy score by applying randomforest.
  
- 
+ ![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task3/screenshots/7.JPG)
+
+![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task3/screenshots/8.JPG)
+
+![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task3/screenshots/9.JPG)
+
+![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task3/screenshots/10.JPG)
  
  
 
@@ -129,11 +145,16 @@ Below is the accuracy score for both test and training data as it yields better 
 **Solution:**
 Importing basic required libraries from nltk and sklearn and we can see our data has ham which means not spam and spam data . Reading data set initially. 
 Importing ‘re’ for use of regular expression and importing nltk for use of stopwords, stemming etc. Importing porter stemmer which helps us to find base root form of word and initializing the variable of porter stemmer and creating empty list where after all data processing we can append to this. Running a for loop through all messages and removing all extra letters or symbols except a-z and A-Z  and replacing with space after removal and at last lowering them to small letters and  splitting each word so it would be helpful for stemming. Checking for each word whether it is present in stop words if it doesn’t exist then it performs stemming on the word and joining them to sentence and appending to list.
+
+![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task4/screenshots/1.JPG)
  
 Next creating bag of words or document matrix using CountVectorizer and object is called with max_features to select frequent words and performing fit_transform on this and converting it to array. As Class column is two categorical data using dummies converting to numerical data upon existence with value 1 and non-existence with value 0.  Using tain_test_split splitting data to training data and testing data then using NaïveBayes classification technique as it yields better results for nltk problems and fitting with train data and predicting using test data. At printing confusion matrix and accuracy scores. 
  
+![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task4/screenshots/2.JPG)
+
 Below is screenshot of code and output samples with accuracy score of model and confusion matrix.
  
+![](https://github.com/sandeepsalkuti/CSEE-5590-CS490-Python-and-Deep-Learning_Project_Exam1/blob/master/task4/screenshots/3.JPG)
 
 
 **Q.5 Pick any dataset online for the classification problem which includes both numeric and non-numeric features**
